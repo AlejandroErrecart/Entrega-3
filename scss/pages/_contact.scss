@@ -1,0 +1,88 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+
+.contacto {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 2.5rem;
+}
+
+.formulariotitulo {
+  text-align: center;
+  color: $muted;
+  margin-bottom: 30px;
+}
+
+/* CONTENEDOR */
+.section__form {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* CARD DEL FORM */
+.form__card {
+  background: $surface;
+  padding: 30px;
+  border-radius: 15px;
+  width: 100%;
+  max-width: 500px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* INPUTS */
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 5px;
+}
+
+/* GRUPO DATOS */
+.datospersonales {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* RADIO */
+.multiplechoice {
+  border: none;
+
+  legend {
+    margin-bottom: 10px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 5px;
+  }
+}
+
+/* CHECKBOX */
+.checkbox {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* BOTÓN PRO */
+button {
+  background: $primary;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}

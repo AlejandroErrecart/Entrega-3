@@ -1,0 +1,31 @@
+@use '../abstracts/variables' as *;
+
+.card {
+  background: $surface;
+  padding: 30px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+
+  &:hover {
+    transform: translateY(-8px);
+  }
+}
+
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(37, 99, 235, 0.3), transparent);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.card:hover::before {
+  opacity: 1;
+}

@@ -1,0 +1,72 @@
+@use '../abstracts/variables' as *;
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: $spacing;
+  max-width: 1100px;
+  margin: auto;
+
+  &__text {
+    h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+
+    h2 {
+      color: $primary;
+      margin-top: 5px;
+    }
+  }
+}
+
+/* FOTO */
+#fotopersonal {
+  width: 150px;
+  border-radius: 50%;
+  border: 3px solid $primary;
+}
+
+section {
+  margin-bottom: 40px;
+}
+
+body {
+  margin: 0;
+  font-family: 'Google Sans Code', monospace;
+  color: $text;
+
+  background: linear-gradient(135deg, #0f172a, #1e293b, #020617);
+  min-height: 100vh;
+}
+
+body {
+  background: linear-gradient(-45deg, #0f172a, #1e293b, #020617, #0f172a);
+  background-size: 400% 400%;
+  animation: gradientMove 12s ease infinite;
+}
+
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+body::before {
+  content: "";
+  position: fixed;
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(37, 99, 235, 0.4), transparent);
+  top: -100px;
+  left: -100px;
+  z-index: -1;
+  filter: blur(100px);
+}

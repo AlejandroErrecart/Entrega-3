@@ -1,0 +1,70 @@
+@use 'sass:color';
+@use '../abstracts/variables' as *;
+
+
+.navgeneral {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(10px);
+  padding: 15px 0;
+
+  ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    list-style: none;
+  }
+
+  a {
+    position: relative;
+    text-decoration: none;
+    color: $text;
+    font-weight: 500;
+    padding: 5px 10px;
+    transition: 0.3s;
+
+    /* línea animada */
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -3px;
+      width: 0%;
+      height: 2px;
+      background: $primary;
+      transition: 0.3s;
+    }
+
+    &:hover {
+      color: $primary;
+    }
+
+    &:hover::after {
+      width: 100%;
+    }
+  }
+}
+
+.navgeneral a:last-child {
+  background: $primary;
+  padding: 8px 16px;
+  border-radius: 20px;
+  color: white;
+
+  &::after {
+    display: none;
+  }
+
+  &:hover {
+   background: color.adjust($primary, $lightness: 10%);
+  }
+}

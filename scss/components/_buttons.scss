@@ -1,0 +1,18 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.btn {
+  padding: 10px 20px;
+  border-radius: $radius;
+  cursor: pointer;
+}
+
+.btn-primary {
+  @extend .btn;
+  background: $primary;
+  color: white;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+}
