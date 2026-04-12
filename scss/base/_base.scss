@@ -7,6 +7,7 @@
   padding: $spacing;
   max-width: 1100px;
   margin: auto;
+  gap: 20px;
 
   &__text {
     h1 {
@@ -23,9 +24,15 @@
 
 /* FOTO */
 #fotopersonal {
-  width: 150px;
+  width: 180px;        
+  height: 180px;       
+  object-fit: cover;   
   border-radius: 50%;
   border: 3px solid $primary;
+}
+
+#fotopersonal:hover {
+  transform: scale(1.05);
 }
 
 section {

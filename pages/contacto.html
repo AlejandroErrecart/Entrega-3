@@ -1,61 +1,77 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <meta name="description" content="Formulario de contacto de Alejandro Errecart. Envíame tu consulta o propuesta laboral.">
+    <meta name="keywords" content="contacto, frontend developer, soporte IT, portfolio">
+    <meta name="author" content="Alejandro Errecart">
+
+    <title>Contacto | Alejandro Errecart</title>
+
+    <!-- CSS -->
     <link rel="stylesheet" href="../css/styles.css">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,350;1,350&family=Orbitron:wght@400..900&family=Pacifico&display=swap"
-        rel="stylesheet">
-    <title>Contacto</title>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,350;1,350&family=Orbitron:wght@400..900&family=Pacifico&display=swap" rel="stylesheet">
 </head>
 
-<body> <!--Parte Escencial 1-->
+<body>
 
     <div class="layout">
 
-        <nav class="navgeneral"> <!--Parte Escencial 3-->
+        <!-- NAVBAR -->
+        <nav class="navgeneral">
             <ul>
-                <li><a href="experiencia.html">Experiencia</a></li>
                 <li><a href="../index.html">Inicio</a></li>
+                <li><a href="sobre-mi.html">Sobre mí</a></li>
+                <li><a href="servicios.html">Servicios</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="contacto.html" aria-current="page">Contacto</a></li>
             </ul>
         </nav>
 
-        <header> <!--Parte Escencial 2-->
+        <!-- HEADER -->
+        <header>
             <h1 class="contacto">Contacto</h1>
         </header>
 
+        <!-- MAIN -->
+        <main class="main">
 
+            <p class="formulariotitulo">
+                Completá el formulario y me pondré en contacto con vos.
+            </p>
 
+            <section class="section__form">
 
-        <main class="main"> <!--Parte Escencial 4-->
+                <form class="form__card" action="#" method="post">
 
-            <p class="formulariotitulo">Completá el formulario y me pondré en contacto</p>
-
-            <section class="section__form"> <!--Parte Escencial 5-->
-
-                <form class="form__card" action="#" method="post"> <!--Comienzo formulario-->
-
+                    <!-- DATOS PERSONALES -->
                     <div class="datospersonales">
-                        <label for="nombre">Nombre:</label> <!--Nombre-->
-                        <input type="text" name="nombre" id="nombre" required> <!--Fin nombre-->
 
-                        <label for="apellido">Apellido:</label> <!--Apellido-->
-                        <input type="text" name="apellido" id="apellido" required> <!--Fin apellido-->
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required>
 
-                        <label for="email">Email:</label> <!--Email-->
-                        <input type="email" name="email" id="email" required> <!--Fin Email-->
+                        <label for="apellido">Apellido:</label>
+                        <input type="text" id="apellido" name="apellido" required>
+
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+
                     </div>
 
-
+                    <!-- MOTIVO -->
                     <fieldset class="multiplechoice">
                         <legend>Motivo de contacto</legend>
 
                         <label class="radio-option">
-                            <input type="radio" name="motivo" value="trabajo">
+                            <input type="radio" name="motivo" value="trabajo" required>
                             Propuesta laboral
                         </label>
 
@@ -65,53 +81,51 @@
                         </label>
                     </fieldset>
 
-
-
-                    <div class="mensaje"> <!--Mensaje-->
+                    <!-- MENSAJE -->
+                    <div class="mensaje">
                         <label for="mensaje">Mensaje</label>
-                        <textarea name="mensaje" id="mensaje" aria-label="Mensaje" rows="5" required></textarea>
-                    </div> <!--Fin mensaje-->
+                        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                    </div>
 
-
-
-                    <!--Checkbox de novedades-->
+                    <!-- CHECKBOX -->
                     <label class="checkbox">
-                        <input type="checkbox">
+                        <input type="checkbox" name="novedades">
                         Deseo recibir novedades
                     </label>
-                    <!--Fin checkbox de novedades-->
 
+                    <!-- BOTÓN -->
+                    <button type="submit">
+                        Enviar
+                    </button>
 
-
-                    <button type="submit"> Enviar </button> <!--Boton para enviar el formulario-->
-
-
-                </form> <!--Cierre del formulario-->
+                </form>
 
             </section>
 
         </main>
 
+        <!-- FOOTER -->
         <footer class="footer">
 
             <p>Seguime en:</p>
-            <a href="https://ar.linkedin.com/">
-                <img src="../img/linkedin.png" alt="linkedin">
+
+            <a href="https://ar.linkedin.com/" target="_blank" rel="noopener">
+                <img src="../img/linkedin.png" alt="LinkedIn">
             </a>
 
-            <a href="https://www.microsoft.com">
-                <img src="../img/gmail.png" alt="gmail">
+            <a href="mailto:tuemail@gmail.com">
+                <img src="../img/gmail.png" alt="Email">
             </a>
 
-            <a href="https://github.com/">
-                <img src="../img/github.png" alt="github">
+            <a href="https://github.com/" target="_blank" rel="noopener">
+                <img src="../img/github.png" alt="GitHub">
             </a>
 
-
-        </footer> <!--Parte Escencial 6-->
-
+        </footer>
 
     </div>
+
 </body>
 
 </html>
+

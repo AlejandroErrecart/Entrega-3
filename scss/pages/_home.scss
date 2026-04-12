@@ -64,3 +64,15 @@ main {
   }
 }
 
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+
+  span {
+    background: #0d6efd;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+  }
+}
