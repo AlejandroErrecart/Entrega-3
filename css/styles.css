@@ -316,6 +316,35 @@ main {
   background: rgb(83.7142857143, 132.4285714286, 239.2857142857);
 }
 
+@media (max-width: 768px) {
+  .navgeneral ul {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 15px;
+    justify-content: center;
+  }
+}
+@media (max-width: 576px) {
+  .navgeneral ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .navgeneral a {
+    display: inline-block;
+    width: auto;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 15px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .navgeneral a:last-child {
+    background: #2563eb;
+    border: none;
+  }
+}
 .contacto {
   text-align: center;
   margin-top: 40px;
